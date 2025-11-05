@@ -1,0 +1,7 @@
+# PostgreSQL environment variables
+POSTGRES_USER=user
+POSTGRES_PASSWORD=password
+POSTGRES_DB=mydatabase
+
+# React App environment variables
+REACT_APP_API_URL=http://localhost:3001/api/contacts
